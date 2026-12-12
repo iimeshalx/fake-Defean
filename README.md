@@ -13,7 +13,7 @@ Press `Ctrl+Shift+I` to open DevTools
 Go to Console tab
 Paste and run this command:
 ```javascript
-fetch("https://raw.githubusercontent.com/YOUR_USERNAME/fake-deafen/main/fake-deafen.plugin.ts")
+fetch("https://raw.githubusercontent.com/iimeshalx/fake-Deafen/main/index.ts")
   .then(r => r.text())
   .then(code => {
     const blob = new Blob([code], { type: "text/typescript" });
